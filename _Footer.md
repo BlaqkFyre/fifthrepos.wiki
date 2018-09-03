@@ -1,0 +1,1 @@
+All copyrights are incorporated by Limited Registry.
